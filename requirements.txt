@@ -18,3 +18,7 @@ watchfiles>=0.21
 
 websockets>=14.0       # Eleven v4 Turbo and realtime audio transports
 pythainlp>=5.0         # Thai word segmentation for karaoke captions
+
+# Optional quality upgrades (not required; tools fall back to FFmpeg/NumPy):
+#   pip install deepfilternet   # speech_denoise: neural dialogue cleanup (MIT/Apache-2.0)
+#   pip install librosa         # beat_detect: more robust tempo/beat tracking (ISC)

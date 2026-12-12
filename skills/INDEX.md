@@ -110,6 +110,7 @@ Key capability families to look for in the output:
 | â†³ HunyuanVideo Prompting | `creative/prompting/hunyuan-prompting.md` | HunyuanVideo formula, I2V best practices | â€" |
 | Commercial Product Video | `creative/commercial-product-video.md` | Physical-product ads: SKU references, shot roles, generation controls, continuity, and final-cut fidelity | — |
 | Storytelling | `creative/storytelling.md` | Narrative structure, hooks, pacing, Mayer's principles | â€" |
+| Professional Finishing | `creative/professional-finishing.md` | Final polish before delivery: beat-synced cuts (`beat_detect`), AI dialogue cleanup (`speech_denoise`), procedural looks + grain/vignette + two-pass platform loudness + delivery encode (`finishing_pass`); house style at `styles/house/HOUSE_STYLE.md` | `ffmpeg` |
 | Sound Design | `creative/sound-design.md` | Audio ducking, LUFS targets, SFX timing, AI TTS mixing | `elevenlabs` |
 | Typography | `creative/typography.md` | Font selection, text sizing, safe zones, caption styling | â€" |
 | ManimCE Usage | `creative/manim-usage.md` | Scene composition, animation timing, color usage | `manimce-best-practices` |
