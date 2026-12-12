@@ -67,6 +67,15 @@ When the user asks to make, create, produce, or generate any video content — a
 
 The intelligence is in the skills, not in improvised code. An agent that reads the director skills and Layer 3 knowledge will produce significantly better output than one that calls tools directly with generic prompts.
 
+### House Style and Professional Finishing
+
+If `styles/house/HOUSE_STYLE.md` contains measured values (not just _TBD_), it is the
+quality bar for every production in this repository: read it at the proposal, edit and
+compose stages and match its rhythm, captions, color and loudness unless the user asks
+otherwise. Before delivering any final render, follow
+`skills/creative/professional-finishing.md` (`speech_denoise` -> `beat_detect` cut plan ->
+`finishing_pass` with the platform loudness target).
+
 ## What OpenMontage Is
 
 OpenMontage is an instruction-driven video production system. The AI agent IS the intelligence — it reads instructions (pipeline manifests + stage director skills + meta skills) and drives the pipeline using tools.
